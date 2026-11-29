@@ -1,0 +1,43 @@
+Astro2001 — a planetarium for the web browser
+Copyright (C) 2025-2026 Michel Pinquier <contact@astro2001.org>
+
+Astro2001 contains two kinds of material, under different terms.
+
+
+1. Software
+
+   The application's code, markup and styles — public/js/, public/css/, public/*.html,
+   public/sw.js, the scripts under scripts/ and the server-side code under functions/ and
+   workers/ — are free software: you can redistribute
+   them and/or modify them under the terms of the GNU General Public License as published by the
+   Free Software Foundation, either version 3 of the License, or (at your option) any later
+   version.
+
+   This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;
+   without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+   See the GNU General Public License for more details.
+
+   You should have received a copy of the GNU General Public License along with this program,
+   in the file COPYING. If not, see <https://www.gnu.org/licenses/>.
+
+   The third-party libraries under public/vendor/ and the fonts under public/fonts/ keep their
+   own licences (MIT, SIL Open Font License), listed in NOTICE.
+
+
+2. Data and images
+
+   The catalogues, maps and pictures under public/data/ and public/img/ are derived from
+   third-party catalogues, surveys and photographs, each under its own terms, listed in NOTICE.
+   They are NOT covered by the GNU General Public License. In particular:
+
+   - the Digitized Sky Survey images (public/img/dss/, public/img/dss-thumbs.webp) may be used
+     freely for scientific and educational purposes, but never in a for-profit product;
+   - the star catalogues (stars9.bin, stars12.bin, star_details.bin…), derived from the ATHYG
+     database and Gaia DR3, and the deep-sky catalogue (dso.json, dso_outlines.json), derived
+     from OpenNGC, are distributed under the Creative Commons Attribution-ShareAlike licence
+     (CC BY-SA 4.0 and 3.0 IGO): a redistributed or modified copy must keep the same licence;
+   - some material is used with its author's permission only and may not be reused outside
+     Astro2001 without asking them (NOTICE, section « Used with permission »).
+
+   The splash photographs (public/img/splash-*) are Michel Pinquier's own work, all rights
+   reserved: they may be redistributed only as part of an unmodified copy of Astro2001.

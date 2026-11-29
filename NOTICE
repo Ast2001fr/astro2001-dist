@@ -1,22 +1,94 @@
-Astro2001 self-hosting archives — third-party material
+Astro2001 — third-party material
 
-Digitized Sky Survey (img/dss/, img/dss-thumbs.webp)
+Astro2001's own code is under the GNU General Public License, version 3 or later (LICENSE,
+COPYING). What follows is not: libraries, fonts, catalogues, maps and pictures made by others,
+each under its own terms. The application credits the same sources under « About… »
+(« Au sujet de… », section « Sources, catalogues and licences »), together with the online
+services it queries but does not ship (Celestrak, Minor Planet Center, Open-Meteo, Copernicus,
+NOAA SWPC, Wikipedia, OpenStreetMap / Nominatim, the CDS's sky surveys…).
 
-  The Digitized Sky Surveys were produced at the Space Telescope Science Institute under
-  U.S. Government grant NAG W-2166. The images of these surveys are based on photographic data
-  obtained using the Oschin Schmidt Telescope on Palomar Mountain and the UK Schmidt Telescope.
-  The plates were processed into the present compressed digital form with the permission of
-  these institutions.
 
-  Copyright: California Institute of Technology; Anglo-Australian Observatory / Science and
-  Technology Facilities Council; Association of Universities for Research in Astronomy.
+LIBRARIES AND FONTS (public/vendor/, public/fonts/)
 
-  Use: the Mikulski Archive for Space Telescopes confirmed (2026-10-25) that these images may be
-  used freely for scientific and educational purposes, websites included, but never in a
-  for-profit application. Redistribution with a paid product, advertising or in-app purchases
-  requires the written permission of the copyright holders.
+  astronomy.browser.js   Astronomy Engine — Don Cross — MIT License
+  satellite.min.js       satellite.js — Shashwat Kandadai and UCSC — MIT License
+  qrcode-generator-*.js  QR Code Generator for JavaScript — Kazuhiko Arase — MIT License
+  IBM Plex Sans / Mono   IBM — SIL Open Font License 1.1
 
-Other data and libraries
 
-  The credits for every catalogue, survey and library the application uses are listed in the
-  application itself, under « About… » (« Au sujet de… »).
+CATALOGUES (public/data/)
+
+  stars9.bin, stars12.bin, stars_ids.bin, star_details.bin, star_dist_ext.bin, stars_named.json
+      ATHYG Database (HYG + Tycho-2 + Gaia DR3) — astronexus — CC BY-SA 4.0
+      Gaia DR3 — ESA/Gaia/DPAC — CC BY-SA 3.0 IGO
+  doubles.json, variables.json
+      Washington Double Star Catalog (Mason et al., USNO) and General Catalogue of Variable
+      Stars (Samus et al., Sternberg Astronomical Institute), through VizieR (CDS, Strasbourg)
+  dso.json, dso_outlines.json
+      OpenNGC — Mattia Verga — CC BY-SA 4.0
+      completed from SIMBAD and VizieR (CDS, Strasbourg): Sharpless, Barnard, Abell, Hickson,
+      Arp, LDN, LBN, vdB, Collinder, Trumpler, Melotte, UGC, Harris, RC3, Cosmicflows-4,
+      Karachentsev et al., Hunt & Reffert, Chornay & Walton, Acker et al. and others
+  wiki_index.bin, wikisum_*.json
+      Wikidata — CC0; Wikipedia article extracts — CC BY-SA 4.0
+  asteroids.json, comets.json
+      JPL Small-Body Database (NASA/JPL-Caltech); Minor Planet Center (IAU)
+  satellites.tle, sats_bright.json, starlink_types.json
+      CelesTrak orbital elements; GCAT — Jonathan McDowell
+  moon_features.json
+      Gazetteer of Planetary Nomenclature — IAU / USGS
+  meteorshowers.json
+      International Meteor Organization
+  constellations.*.json
+      d3-celestial — Olaf Frohn — BSD 3-Clause License
+  cities.json
+      GeoNames — CC BY 4.0
+  world.json
+      Natural Earth — public domain
+  ΔT table (public/js/deltat.js)
+      US Naval Observatory — observed and predicted values
+
+
+PICTURES (public/img/)
+
+  img/dss/, img/dss-thumbs.webp
+      Digitized Sky Survey. The Digitized Sky Surveys were produced at the Space Telescope
+      Science Institute under U.S. Government grant NAG W-2166. The images of these surveys are
+      based on photographic data obtained using the Oschin Schmidt Telescope on Palomar Mountain
+      and the UK Schmidt Telescope. The plates were processed into the present compressed
+      digital form with the permission of these institutions.
+      DSS images © California Institute of Technology (POSS-II), Anglo-Australian Observatory
+      Board and UK SERC/PPARC, now STFC (UK Schmidt), AURA (other material). Colourised by the
+      CDS, Strasbourg.
+      The Mikulski Archive for Space Telescopes confirmed on 2026-10-25 that these images may
+      be used freely for scientific and educational purposes, websites included, but NEVER in a
+      for-profit application: redistribution with a paid product, advertising or in-app
+      purchases requires the written permission of the copyright holders.
+  img/dso/
+      Photographs of Messier, NGC and IC objects from Wikimedia Commons, each under the licence
+      stated on its Commons page (mostly CC BY, CC BY-SA or public domain)
+  img/textures/ (planets, Sun, Moon)
+      Solar System Scope — CC BY 4.0
+  img/m3d/
+      NASA/JPL-Caltech, USGS, SSI, LPI, JHUAPL/SwRI mission maps (LRO LOLA, New Horizons,
+      Voyager, Viking, Galileo, Cassini) — public domain or free of rights
+  img/iss.jpg
+      NASA — public domain
+
+
+USED WITH PERMISSION — not under an open licence
+
+  These are part of Astro2001 by their authors' leave. They may be redistributed only within an
+  unmodified copy of Astro2001; any other use needs their own permission.
+
+  data/lightpollution.png
+      Light Pollution Atlas 2025 — David Lorenz, from the VIIRS night lights of the Earth
+      Observation Group (Payne Institute, Colorado School of Mines); artificial part,
+      resampled and quantised — djlorenz.github.io/astronomy/lp
+  img/textures/milkyway.webp
+      « Ciel 360 » starless panorama — Frédéric Tapissier / Serge Brunier
+  data/gottlieb.json
+      Names of the objects Steve Gottlieb observed, for the links to his notes —
+      deepskygottlieb.com
+  img/splash-*
+      Michel Pinquier — all rights reserved

@@ -36,15 +36,19 @@ sudo nginx -t && sudo systemctl reload nginx
 Astro2001 is then at `http://<host>/astro2001/`. The nginx files are generated for each version:
 replace them with every update, or the new version will not start.
 
-## Terms of use
+## Licence
 
-No licence has been chosen yet for the application; until one is published here, please ask before
-redistributing these archives.
+Astro2001's code is free software under the GNU General Public License, version 3 or later
+(`LICENSE`, `COPYING`). Its catalogues and pictures are not: each keeps its source's terms, listed
+in `NOTICE`. Two of them matter for anyone redistributing these archives:
 
-Whatever that licence will be, one condition already applies: the deep-sky pictures in
-`img/dss/` and `img/dss-thumbs.webp` are cut from the **Digitized Sky Survey**, © California
-Institute of Technology, Anglo-Australian Observatory / STFC and Association of Universities for
-Research in Astronomy. The Mikulski Archive for Space Telescopes allows their free use for
-scientific and educational purposes, websites included, but **never in a for-profit product**. Any
-redistribution tied to a paid product, advertising or in-app purchases needs the copyright holders'
-written permission first. See `NOTICE`.
+- the deep-sky pictures in `img/dss/` and `img/dss-thumbs.webp` are cut from the **Digitized Sky
+  Survey**, © California Institute of Technology, Anglo-Australian Observatory / STFC and
+  Association of Universities for Research in Astronomy. The Mikulski Archive for Space Telescopes
+  allows their free use for scientific and educational purposes, websites included, but **never in
+  a for-profit product**: any redistribution tied to a paid product, advertising or in-app
+  purchases needs the copyright holders' written permission first;
+- a few files are in Astro2001 by their authors' leave only (the light-pollution map, the Milky Way
+  panorama): redistribute them within an unmodified Astro2001, nowhere else.
+
+The star and deep-sky catalogues, derived from ATHYG, Gaia DR3 and OpenNGC, are under CC BY-SA.
