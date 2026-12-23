@@ -20,15 +20,25 @@ CATALOGUES (public/data/)
 
   stars9.bin, stars12.bin, stars_ids.bin, star_details.bin, star_dist_ext.bin, stars_named.json
       ATHYG Database (HYG + Tycho-2 + Gaia DR3) — astronexus — CC BY-SA 4.0
-      Gaia DR3 — ESA/Gaia/DPAC — CC BY-SA 3.0 IGO
+  stars12.bin also holds 282,223 stars taken directly from Gaia DR3
+      Credit: ESA, Gaia DPAC — CC BY-NC 3.0 IGO: no commercial use. ESA requires its prior
+      authorisation for any commercial use of the Gaia data (data.licences@esa.int,
+      https://www.cosmos.esa.int/web/esdc/terms-and-conditions).
   doubles.json, variables.json
       Washington Double Star Catalog (Mason et al., USNO) and General Catalogue of Variable
       Stars (Samus et al., Sternberg Astronomical Institute), through VizieR (CDS, Strasbourg)
+  colour_stars.json
+      Drawn from the star catalogues above (ATHYG) — CC BY-SA 4.0
   dso.json, dso_outlines.json
       OpenNGC — Mattia Verga — CC BY-SA 4.0
       completed from SIMBAD and VizieR (CDS, Strasbourg): Sharpless, Barnard, Abell, Hickson,
       Arp, LDN, LBN, vdB, Collinder, Trumpler, Melotte, UGC, Harris, RC3, Cosmicflows-4,
       Karachentsev et al., Hunt & Reffert, Chornay & Walton, Acker et al. and others
+  dso_full.json
+      Markarian et al. (1989), Vorontsov-Velyaminov, Abell, Corwin & Olowin (1989), Arp & Madore
+      (1987), through SIMBAD and VizieR (CDS, Strasbourg)
+  exoplanets.json
+      NASA Exoplanet Archive (Caltech / IPAC)
   wiki_index.bin, wikisum_*.json
       Wikidata — CC0; Wikipedia article extracts — CC BY-SA 4.0
   asteroids.json, comets.json
@@ -69,6 +79,9 @@ PICTURES (public/img/)
       stated on its Commons page (mostly CC BY, CC BY-SA or public domain)
   img/textures/ (planets, Sun, Moon)
       Solar System Scope — CC BY 4.0
+  img/textures/milkyway.webp
+      Map of the Milky Way made from Gaia DR4 data — Credit: ESA, Gaia DPAC — CC BY-NC 3.0 IGO:
+      no commercial use (see stars12.bin above)
   img/m3d/
       NASA/JPL-Caltech, USGS, SSI, LPI, JHUAPL/SwRI mission maps (LRO LOLA, New Horizons,
       Voyager, Viking, Galileo, Cassini) — public domain or free of rights
@@ -85,8 +98,9 @@ USED WITH PERMISSION — not under an open licence
       Light Pollution Atlas 2025 — David Lorenz, from the VIIRS night lights of the Earth
       Observation Group (Payne Institute, Colorado School of Mines); artificial part,
       resampled and quantised — djlorenz.github.io/astronomy/lp
-  img/textures/milkyway.webp
-      « Ciel 360 » starless panorama — Frédéric Tapissier / Serge Brunier
+  data/wap_stars.json, and the asterisms and sky-culture names in data/dso.json
+      World Asterisms Project — Charles Ennis, Royal Astronomical Society of Canada (RASC).
+      The credit is asked for on every use.
   data/gottlieb.json
       Names of the objects Steve Gottlieb observed, for the links to his notes —
       deepskygottlieb.com
