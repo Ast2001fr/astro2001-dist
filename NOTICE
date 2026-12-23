@@ -20,7 +20,8 @@ CATALOGUES (public/data/)
 
   stars9.bin, stars12.bin, stars_ids.bin, star_details.bin, star_dist_ext.bin, stars_named.json
       ATHYG Database (HYG + Tycho-2 + Gaia DR3) — astronexus — CC BY-SA 4.0
-  stars12.bin also holds 282,223 stars taken directly from Gaia DR3
+  stars12.bin (astro2001.org only: it is not in the self-hosting archive) also holds 282,223 stars
+  taken directly from Gaia DR3
       Credit: ESA, Gaia DPAC — CC BY-NC 3.0 IGO: no commercial use. ESA requires its prior
       authorisation for any commercial use of the Gaia data (data.licences@esa.int,
       https://www.cosmos.esa.int/web/esdc/terms-and-conditions).
@@ -81,7 +82,7 @@ PICTURES (public/img/)
       Solar System Scope — CC BY 4.0
   img/textures/milkyway.webp
       Map of the Milky Way made from Gaia DR4 data — Credit: ESA, Gaia DPAC — CC BY-NC 3.0 IGO:
-      no commercial use (see stars12.bin above)
+      no commercial use without ESA's prior authorisation (data.licences@esa.int)
   img/m3d/
       NASA/JPL-Caltech, USGS, SSI, LPI, JHUAPL/SwRI mission maps (LRO LOLA, New Horizons,
       Voyager, Viking, Galileo, Cassini) — public domain or free of rights

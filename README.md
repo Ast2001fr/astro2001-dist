@@ -22,7 +22,7 @@ The latest version is always at
 
 ## Install
 
-The archive unpacks into one folder, `astro2001/`, about 135 MB, most of it star catalogues and
+The archive unpacks into one folder, `astro2001/`, about 120 MB, most of it star catalogues and
 deep-sky pictures. Its `INSTALL-SERVER.md` has the full instructions. In short, for an nginx that
 already serves an [OST](https://documentation.ostserver.fr) server:
 
@@ -48,9 +48,8 @@ in `NOTICE`. Three of them matter for anyone redistributing these archives:
   allows their free use for scientific and educational purposes, websites included, but **never in
   a for-profit product**: any redistribution tied to a paid product, advertising or in-app
   purchases needs the copyright holders' written permission first;
-- the stars of magnitude 11 to 12 taken from **Gaia DR3** (in `data/stars12.bin`) and the map of the
-  Milky Way (`img/textures/milkyway.webp`), made from Gaia DR4, come from data under CC BY-NC 3.0 IGO
-  (Credit: ESA, Gaia DPAC): **no commercial use** without ESA's prior authorisation;
+- the map of the Milky Way (`img/textures/milkyway.webp`) is made from **Gaia DR4** data, under
+  CC BY-NC 3.0 IGO (Credit: ESA, Gaia DPAC): **no commercial use** without ESA's prior authorisation;
 - a few files are in Astro2001 by their authors' leave only (the light-pollution map, the names of the
   World Asterisms Project): redistribute them within an unmodified Astro2001, nowhere else.
 

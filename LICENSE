@@ -36,9 +36,9 @@ Astro2001 contains two kinds of material, under different terms.
      star_details.bin…) and from OpenNGC in the deep-sky catalogue (dso.json, dso_outlines.json)
      is under the Creative Commons Attribution-ShareAlike licence (CC BY-SA 4.0): a redistributed
      or modified copy of it must keep the same licence;
-   - the stars of stars12.bin taken directly from Gaia DR3, and the map of the Milky Way
-     (public/img/textures/milkyway.webp), made from Gaia DR4 (Credit: ESA, Gaia DPAC), come from data
-     under the Creative Commons Attribution-NonCommercial licence (CC BY-NC 3.0 IGO): no commercial
+   - the stars of stars12.bin (not in the self-hosting archive) taken directly from Gaia DR3, and
+     the map of the Milky Way (public/img/textures/milkyway.webp), made from Gaia DR4 (Credit: ESA,
+     Gaia DPAC), come from data under the Creative Commons Attribution-NonCommercial licence (CC BY-NC 3.0 IGO): no commercial
      use without ESA's prior authorisation;
    - some material is used with its author's permission only and may not be reused outside
      Astro2001 without asking them (NOTICE, section « Used with permission »).
