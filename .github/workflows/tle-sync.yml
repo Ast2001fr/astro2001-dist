@@ -40,6 +40,11 @@ jobs:
           # The key only ever goes to the site itself, whatever target was typed.
           case "$TARGET" in https://www.astro2001.org|https://beta.astro2001.org) ;;
             *) echo "::error::target refused: $TARGET"; exit 1 ;; esac
+          # The key first, with a body the relay always refuses (422): a wrong key costs CelesTrak nothing.
+          chk=$(curl -sS --max-time 30 -o /dev/null -w '%{http_code}' -X POST -H "Authorization: Bearer $KEY" \
+            -H 'Content-Type: text/plain' --data-binary 'key check' "$TARGET/tle/stations") || chk=000
+          if [ "$chk" != 422 ]; then echo "::error::key refused or relay not configured: HTTP $chk"; exit 1; fi
+          echo "key check: HTTP $chk, accepted"
           ok=0; fail=0
           for g in $GROUPS; do
             code=$(curl -sS --compressed -A 'Astro2001 (+https://astro2001.org)' --max-time 90 \
