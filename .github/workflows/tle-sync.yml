@@ -16,6 +16,10 @@ on:
       target:
         description: Site that receives the groups
         default: https://www.astro2001.org
+      check_only:
+        description: Only check the key, download nothing
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -31,6 +35,7 @@ jobs:
     env:
       TARGET: ${{ inputs.target || 'https://www.astro2001.org' }}
       KEY: ${{ secrets.TLE_PUSH_KEY }}
+      CHECK_ONLY: ${{ inputs.check_only }}
       GROUPS: stations visual science engineering resource weather goes military radar geodetic education amateur starlink
     steps:
       - name: Celestrak → relay
@@ -45,6 +50,7 @@ jobs:
             -H 'Content-Type: text/plain' --data-binary 'key check' "$TARGET/tle/stations") || chk=000
           if [ "$chk" != 422 ]; then echo "::error::key refused or relay not configured: HTTP $chk"; exit 1; fi
           echo "key check: HTTP $chk, accepted"
+          if [ "$CHECK_ONLY" = true ]; then exit 0; fi
           ok=0; fail=0
           for g in $GROUPS; do
             code=$(curl -sS --compressed -A 'Astro2001 (+https://astro2001.org)' --max-time 90 \
